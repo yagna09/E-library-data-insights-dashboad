@@ -1,0 +1,101 @@
+Transaction ID,Borrow Date,Return Date,User ID,Book Title,Genre,Borrowing Duration (Days)
+1,2023-12-06,2023-12-26,7590,Mystic River,Biography,20
+2,2023-04-20,2023-05-19,8138,Galaxy Quest,Horror,29
+3,2023-03-01,2023-03-30,6656,Hidden Truth,Horror,29
+4,2023-09-26,2023-10-19,2091,Shadow Hunter,Sci-Fi,23
+5,2023-08-16,2023-08-17,5152,Love Forever,Biography,1
+6,2023-07-08,2023-07-18,2643,Shadow Hunter,Fiction,10
+7,2023-05-16,2023-06-02,5054,Dream Catcher,Fantasy,17
+8,2023-10-09,2023-11-03,5453,Love Forever,Biography,25
+9,2023-12-30,2024-01-06,7501,Life of Legends,Biography,7
+10,2023-11-05,2023-11-12,7813,The Lost World,Fiction,7
+11,2023-02-01,2023-02-06,1086,Life of Legends,Biography,5
+12,2023-06-06,2023-06-17,8337,Hidden Truth,Fiction,11
+13,2023-11-10,2023-12-05,3357,Mystic River,Biography,25
+14,2023-09-15,2023-09-24,5422,Galaxy Quest,Sci-Fi,9
+15,2023-01-14,2023-02-07,4325,Dream Catcher,Horror,24
+16,2023-03-29,2023-04-22,6111,Life of Legends,Biography,24
+17,2023-08-30,2023-09-23,7480,Beyond Time,Fiction,24
+18,2023-03-05,2023-03-06,5939,Haunted Nights,Mystery,1
+19,2023-05-22,2023-06-05,3059,Haunted Nights,Biography,14
+20,2023-09-01,2023-09-10,5936,Hidden Truth,Mystery,9
+21,2023-04-22,2023-05-19,6778,Dream Catcher,Fiction,27
+22,2023-04-23,2023-05-15,7481,Galaxy Quest,Horror,22
+23,2023-01-16,2023-02-12,8982,Mystic River,Romance,27
+24,2023-06-12,2023-07-07,7849,Hidden Truth,Fiction,25
+25,2023-03-21,2023-04-06,8145,Hidden Truth,Fiction,16
+26,2023-06-16,2023-06-27,6543,Life of Legends,Horror,11
+27,2023-07-03,2023-07-10,7676,Mystic River,Mystery,7
+28,2023-07-21,2023-08-10,5335,Love Forever,Mystery,20
+29,2023-07-17,2023-07-21,3696,Shadow Hunter,Mystery,4
+30,2023-08-06,2023-08-18,7026,Mystic River,Biography,12
+31,2023-03-03,2023-03-24,9388,Galaxy Quest,Biography,21
+32,2023-10-10,2023-11-03,3824,The Lost World,Biography,24
+33,2023-12-09,2023-12-14,4077,Life of Legends,Biography,5
+34,2023-03-06,2023-03-22,9480,Galaxy Quest,Horror,16
+35,2023-07-24,2023-08-21,3605,Haunted Nights,Horror,28
+36,2023-11-12,2023-12-12,8896,Beyond Time,Fiction,30
+37,2023-07-07,2023-07-15,6846,Beyond Time,Horror,8
+38,2023-09-20,2023-10-16,1485,Shadow Hunter,Fiction,26
+39,2023-01-11,2023-01-18,9813,Dream Catcher,Biography,7
+40,2023-06-29,2023-07-26,4178,Beyond Time,Romance,27
+41,2023-01-17,2023-02-16,6823,The Lost World,Fiction,30
+42,2023-07-19,2023-08-17,8660,Mystic River,Sci-Fi,29
+43,2023-03-26,2023-04-09,4685,Mystic River,Horror,14
+44,2023-10-01,2023-10-06,7161,Shadow Hunter,Horror,5
+45,2023-11-23,2023-12-04,6760,Hidden Truth,Fiction,11
+46,2023-12-11,2023-12-18,6382,Shadow Hunter,Mystery,7
+47,2023-11-18,2023-11-30,9401,Love Forever,Biography,12
+48,2023-03-14,2023-03-28,8707,Life of Legends,Fiction,14
+49,2023-10-25,2023-11-01,8001,Galaxy Quest,Romance,7
+50,2023-05-20,2023-05-29,7042,Mystic River,Fantasy,9
+51,2023-04-28,2023-05-21,8709,Shadow Hunter,Mystery,23
+52,2023-10-08,2023-10-31,4552,Life of Legends,Horror,23
+53,2023-01-03,2023-01-19,1135,Dream Catcher,Horror,16
+54,2023-09-19,2023-10-04,4824,The Lost World,Horror,15
+55,2023-12-11,2024-01-09,7908,Galaxy Quest,Fantasy,29
+56,2023-08-06,2023-08-07,4850,Shadow Hunter,Fiction,1
+57,2023-02-10,2023-02-14,4792,Love Forever,Sci-Fi,4
+58,2023-03-21,2023-04-17,6994,Hidden Truth,Horror,27
+59,2023-02-19,2023-02-22,5765,Haunted Nights,Biography,3
+60,2023-11-15,2023-12-06,4035,Haunted Nights,Horror,21
+61,2023-08-09,2023-09-01,6267,Dream Catcher,Sci-Fi,23
+62,2023-10-21,2023-11-01,8364,Beyond Time,Mystery,11
+63,2023-08-22,2023-09-17,5665,Hidden Truth,Fiction,26
+64,2023-09-11,2023-10-01,8551,Hidden Truth,Biography,20
+65,2023-11-03,2023-11-08,4472,Mystic River,Horror,5
+66,2023-03-04,2023-03-12,6289,Shadow Hunter,Fantasy,8
+67,2023-09-13,2023-10-10,3168,Love Forever,Sci-Fi,27
+68,2023-12-03,2024-01-02,7697,Love Forever,Romance,30
+69,2023-08-16,2023-09-02,8286,Haunted Nights,Fiction,17
+70,2023-09-07,2023-10-01,7707,Haunted Nights,Fantasy,24
+71,2023-09-02,2023-09-06,5410,Hidden Truth,Fantasy,4
+72,2023-08-30,2023-09-22,4866,Mystic River,Sci-Fi,23
+73,2023-07-27,2023-08-22,9725,Haunted Nights,Horror,26
+74,2023-06-05,2023-06-23,1687,Beyond Time,Sci-Fi,18
+75,2023-08-02,2023-08-29,1844,Life of Legends,Biography,27
+76,2023-04-04,2023-04-05,5303,The Lost World,Biography,1
+77,2023-11-23,2023-12-09,6181,Dream Catcher,Mystery,16
+78,2023-04-25,2023-05-16,7451,The Lost World,Horror,21
+79,2023-04-05,2023-04-06,9368,Mystic River,Romance,1
+80,2023-02-19,2023-03-09,3528,Haunted Nights,Mystery,18
+81,2023-09-22,2023-10-19,2476,Dream Catcher,Sci-Fi,27
+82,2023-10-30,2023-11-11,1502,Galaxy Quest,Romance,12
+83,2023-07-15,2023-08-04,3379,Mystic River,Sci-Fi,20
+84,2023-02-25,2023-03-07,3922,Haunted Nights,Romance,10
+85,2023-11-10,2023-12-07,2460,Mystic River,Biography,27
+86,2023-12-16,2023-12-19,7999,Beyond Time,Fantasy,3
+87,2023-05-05,2023-05-17,4399,Haunted Nights,Fiction,12
+88,2023-03-10,2023-03-18,9243,Hidden Truth,Horror,8
+89,2023-06-21,2023-07-02,4647,Hidden Truth,Romance,11
+90,2023-05-01,2023-05-05,1814,Dream Catcher,Romance,4
+91,2023-10-13,2023-11-07,7977,Hidden Truth,Fiction,25
+92,2023-09-25,2023-10-13,3301,Love Forever,Horror,18
+93,2023-12-13,2023-12-16,5899,Shadow Hunter,Romance,3
+94,2023-05-17,2023-06-09,3562,Dream Catcher,Mystery,23
+95,2023-06-27,2023-07-18,8223,Shadow Hunter,Fiction,21
+96,2023-12-02,2023-12-20,8338,Beyond Time,Romance,18
+97,2023-05-18,2023-05-29,7451,Life of Legends,Sci-Fi,11
+98,2023-09-16,2023-10-02,5164,Love Forever,Sci-Fi,16
+99,2023-09-20,2023-09-21,5892,Haunted Nights,Fiction,1
+100,2023-07-04,2023-07-15,4934,Galaxy Quest,Mystery,11
